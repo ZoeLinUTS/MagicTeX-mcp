@@ -71,7 +71,7 @@
     "playwright": "^1.62.0",
     "texlyre-busytex": "^1.2.3",
     "tsx": "^4.19.0",
-    "ws": "^8.18.0",
+    "ws": "^8.23.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
